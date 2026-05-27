@@ -1,0 +1,56 @@
+[09-Mar-2026 02:36:00 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Customize_Image_Control" not found in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php on line 17
+[12-Mar-2026 02:36:43 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Customize_Image_Control" not found in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php on line 17
+[13-Mar-2026 03:52:01 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Customize_Image_Control" not found in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php on line 17
+[13-Mar-2026 21:03:39 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Customize_Image_Control" not found in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php on line 17
+[14-Mar-2026 07:50:46 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Customize_Image_Control" not found in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php on line 17
+[15-Mar-2026 07:00:05 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Customize_Image_Control" not found in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php on line 17
+[16-Mar-2026 14:29:55 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Customize_Image_Control" not found in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php on line 17
+[17-Mar-2026 02:48:35 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Customize_Image_Control" not found in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php on line 17
+[17-Mar-2026 23:26:57 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Customize_Image_Control" not found in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php on line 17
+[18-Mar-2026 10:53:03 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Customize_Image_Control" not found in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php on line 17
+[18-Mar-2026 22:19:05 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Customize_Image_Control" not found in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php on line 17
+[20-Mar-2026 21:45:24 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Customize_Image_Control" not found in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php on line 17
+[21-Mar-2026 06:40:20 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Customize_Image_Control" not found in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php on line 17
+[23-Mar-2026 00:08:41 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Customize_Image_Control" not found in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/customize/class-wp-customize-cropped-image-control.php on line 17

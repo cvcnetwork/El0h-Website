@@ -1,0 +1,4 @@
+[12-May-2026 00:02:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function _deprecated_file() in /home/riaan/public_html/survey/wp-includes/class-snoopy.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/class-snoopy.php on line 6

@@ -1,0 +1,12 @@
+[07-Oct-2024 01:21:11 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/riaan/public_html/survey/wp-includes/blocks/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/blocks/index.php on line 8
+[16-Oct-2024 05:24:04 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/riaan/public_html/survey/wp-includes/blocks/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/blocks/index.php on line 8
+[06-Mar-2026 08:55:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/riaan/public_html/survey/wp-includes/blocks/gallery.php:35
+Stack trace:
+#0 {main}
+  thrown in /home/riaan/public_html/survey/wp-includes/blocks/gallery.php on line 35
